@@ -1,0 +1,16 @@
+server:
+  port: 9192
+
+spring:
+  application:
+    name: student-management-system
+  datasource:
+    username: root
+    password: 1234
+    url: jdbc:mysql://localhost:3306/sms_db
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+      format_sql: true
